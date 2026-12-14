@@ -94,8 +94,9 @@ EOT;
   <meta property="og:url" content="https://futurelandprotopia.jp/">
   <meta property="og:image" content="https://futurelandprotopia.jp/img/ogp.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
-  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="icon" href="favicon.ico?v=20261214" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=20261214">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=20261214">
   <link rel="stylesheet" href="css/style.css?v=<?php echo @filemtime(__DIR__ . '/css/style.css'); ?>">
 
   <!-- font -->
