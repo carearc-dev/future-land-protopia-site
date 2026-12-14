@@ -231,7 +231,7 @@ EOT;
 
       <article class="character-card">
         <div class="character-image">
-          <img src="img/character03-v2.webp" alt="キャメロン" class="item js-fadeup-1">
+          <img src="img/character03-v3.webp" alt="キャメロン" class="item js-fadeup-1">
         </div>
         <p class="character-name">Cameron（キャメロン）</p>
         <p class="character-copy">ちょっぴりおてんばで、<br>
@@ -509,6 +509,23 @@ EOT;
     <div class="newsList">
 
       <!-- 繰り返し（新しい記事を上に追加する。画像は縦長4:5、img/ に 720×900 の WebP で置く） -->
+      <article class="newsItem">
+        <div class="newsImg"><img src="img/news-20261214.webp" alt="丸眼鏡とチェックの帽子・ジャケット姿で杖を持ち、森の木の枝にとまるピンクのフクロウ" width="720" height="900" loading="lazy" decoding="async"></div>
+        <time class="newsDate" datetime="2026-12-14">2026.12.14</time>
+        <h3 class="newsItemTitle">【花の惑星から何者？🦉】</h3>
+
+        <p class="newsText">
+          ホーホッホッホッホォ～♪♪♪<br>
+          はじめましてじゃなぁ～<br>
+          <br>
+          <span class="phrase">ワシは銀河系にある｢花の惑星｣から</span><span class="phrase">この美しい地球に</span><span class="phrase">｢FUTURE LAND PROTOPIA｣の</span><span class="phrase">フラッティ、キャメロン、エリオットの</span><span class="phrase">“地球に優しい” “人に優しい”活動を</span><span class="phrase">見守るために</span><span class="phrase">ひそかにやってきたんじゃぁ</span><br>
+          <br>
+          <span class="phrase">そんな訳じゃから</span><span class="phrase">ワシの居場所は</span><span class="phrase">まだ教えられんけど、</span><span class="phrase">人と動物が共存するこの地球のために</span><span class="phrase">ワシからもメッセージを</span><span class="phrase">伝えていくから</span><span class="phrase">読んでくれると幸いじゃ。。。</span><br>
+          <br>
+          <span class="phrase">To be continued............</span><span class="phrase">次回に続く</span>
+        </p>
+      </article>
+
       <article class="newsItem">
         <div class="newsImg"><img src="img/news-20261104.webp" alt="花に囲まれたラウンジでケーキを囲み、ティータイムを楽しむエリオット・フラッティ・キャメロン" width="720" height="900" loading="lazy" decoding="async"></div>
         <time class="newsDate" datetime="2026-11-04">2026.11.04</time>
