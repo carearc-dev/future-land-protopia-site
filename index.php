@@ -528,7 +528,7 @@ EOT;
       <article class="newsItem">
         <div class="newsImg"><img src="img/news-20261214.webp" alt="丸眼鏡とチェックの帽子・ジャケット姿で杖を持ち、森の木の枝にとまるピンクのフクロウ" width="720" height="900" loading="lazy" decoding="async"></div>
         <time class="newsDate" datetime="2026-12-14">2026.12.14</time>
-        <h3 class="newsItemTitle">【花の惑星から何者？🦉】</h3>
+        <h3 class="newsItemTitle">花の惑星から何者？🦉</h3>
 
         <p class="newsText">
           ホーホッホッホッホォ～♪♪♪<br>
@@ -545,7 +545,7 @@ EOT;
       <article class="newsItem">
         <div class="newsImg"><img src="img/news-20261104.webp" alt="花に囲まれたラウンジでケーキを囲み、ティータイムを楽しむエリオット・フラッティ・キャメロン" width="720" height="900" loading="lazy" decoding="async"></div>
         <time class="newsDate" datetime="2026-11-04">2026.11.04</time>
-        <h3 class="newsItemTitle"><span class="phrase">【お花の手入れのあとの</span><span class="phrase">素敵なラウンジで、</span><span class="phrase">みんなと共に</span><span class="phrase">幸せなティータイム🌹】</span></h3>
+        <h3 class="newsItemTitle"><span class="phrase">お花の手入れのあとの</span><span class="phrase">素敵なラウンジで、</span><span class="phrase">みんなと共に</span><span class="phrase">幸せなティータイム🌹</span></h3>
 
         <p class="newsText">
           <strong>フラッティ</strong><br>
@@ -564,7 +564,7 @@ EOT;
       <article class="newsItem">
         <div class="newsImg"><img src="img/news-20261023.webp" alt="ハロウィンの仮装をしたエリオット・フラッティ・キャメロンと「Happy Halloween to each other.」の文字" width="720" height="900" loading="lazy" decoding="async"></div>
         <time class="newsDate" datetime="2026-10-23">2026.10.23</time>
-        <h3 class="newsItemTitle">「FUTURE LAND PROTOPIA」</h3>
+        <h3 class="newsItemTitle">FUTURE LAND PROTOPIA</h3>
 
         <p class="newsText">
           世界の子どもたちへ<br>
@@ -579,7 +579,7 @@ EOT;
       <article class="newsItem">
         <div class="newsImg"><img src="img/news-20261021.webp?v=20261103" alt="花畑で花束を持つエリオット・フラッティ・キャメロン" width="720" height="900" loading="lazy" decoding="async"></div>
         <time class="newsDate" datetime="2026-10-21">2026.10.21</time>
-        <h3 class="newsItemTitle">「FUTURE LAND PROTOPIA」</h3>
+        <h3 class="newsItemTitle">FUTURE LAND PROTOPIA</h3>
 
         <p class="newsText">
           "地球に優しい" "人に優しい"ことを<br>
