@@ -511,6 +511,21 @@ EOT;
 
       <!-- 繰り返し（新しい記事を上に追加する。画像は縦長4:5、img/ に 720×900 の WebP で置く） -->
       <article class="newsItem">
+        <div class="newsImg"><img src="img/news-20261216.webp" alt="星空の下、クリスマスツリーの前でサンタ帽やノルディック柄の服を着たエリオット・フラッティ・キャメロンと「Merry Christmas」の文字" width="720" height="900" loading="lazy" decoding="async"></div>
+        <time class="newsDate" datetime="2026-12-16">2026.12.16</time>
+        <h3 class="newsItemTitle">Merry Christmas🎅🎄 ✨✨✨</h3>
+
+        <p class="newsText">
+          <span class="phrase">おだやかで笑いのたえない</span><span class="phrase">クリスマスを迎えてね🎵</span><br>
+          <span class="phrase">すてきな一年に</span><span class="phrase">なりますように✨✨✨✨</span><br>
+          <span class="phrase">フラッティ&amp;キャメロン&amp;エリオットより</span><br>
+          <br>
+          Wishing you peace,love,and laughter this Christmas,and every good wish for the year ahead✨✨✨✨<br>
+          Flatty ,Cameron,Elliot
+        </p>
+      </article>
+
+      <article class="newsItem">
         <div class="newsImg"><img src="img/news-20261214.webp" alt="丸眼鏡とチェックの帽子・ジャケット姿で杖を持ち、森の木の枝にとまるピンクのフクロウ" width="720" height="900" loading="lazy" decoding="async"></div>
         <time class="newsDate" datetime="2026-12-14">2026.12.14</time>
         <h3 class="newsItemTitle">【花の惑星から何者？🦉】</h3>
